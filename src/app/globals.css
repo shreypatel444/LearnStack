@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0f0f0f;
+  --color-ink-muted: #5a5a6b;
+  --color-ink-faint: #9898a8;
+  --color-bg: #fafaf7;
+  --color-surface: #ffffff;
+  --color-surface-2: #f4f4f0;
+  --color-accent: #e8390e;
+  --color-accent-2: #0047ff;
+  --color-border: #e2e2da;
+
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-body: var(--font-dm-sans), system-ui, sans-serif;
+  --font-mono: var(--font-dm-mono), monospace;
+}
+
+::-webkit-scrollbar { 
+  width: 4px; 
+  height: 4px;
+}
+::-webkit-scrollbar-thumb { 
+  background: var(--color-accent); 
+}
+
+@media (max-width: 768px) {
+  ::-webkit-scrollbar-thumb { 
+    background: var(--color-bg); 
+    border-radius: 4px;
+  }
+}
+
+@keyframes custom-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.4); opacity: 0.7; }
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.path-step:last-child .step-arrow { display: none; }
+
+@media (max-width: 768px) {
+  .path-step:nth-child(even) .step-arrow { display: none; }
+}
+
+@media (max-width: 640px) {
+  .step-arrow { display: none; }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes pulse-height {
+  0%, 100% { transform: scaleY(0.4); opacity: 0.5; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+
+.loader-bar {
+  animation: pulse-height 1s ease-in-out infinite;
+}
+.loader-bar-1 { animation-delay: 0s; }
+.loader-bar-2 { animation-delay: 0.15s; }
+.loader-bar-3 { animation-delay: 0.3s; }

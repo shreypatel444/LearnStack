@@ -1,0 +1,8 @@
+export const roadmapsData = [
+  { id: 'javascript', icon: '⚡', num: '01', name: 'JavaScript Developer', desc: 'Master JavaScript and its ecosystem to become a professional.', badge: 'Core', badgeClass: 'bg-[#e8f5e9] text-[#2e7d32]', lessons: '200 lessons' },
+  { id: 'frontend', icon: '🎨', num: '02', name: 'Frontend Developer', desc: 'Master HTML, CSS, JavaScript, React, and build stunning, responsive user interfaces.', badge: 'Popular', badgeClass: 'bg-[#fff8e1] text-[#f57f17]', lessons: '120 lessons' },
+  { id: 'backend', icon: '⚙️', num: '03', name: 'Backend Developer', desc: 'Learn Node.js, databases, APIs, server architecture, and security best practices.', badge: 'Core', badgeClass: 'bg-[#e8f5e9] text-[#2e7d32]', lessons: '110 lessons' },
+  { id: 'fullstack', icon: '🚀', num: '04', name: 'Full Stack Developer', desc: 'Combine frontend and backend skills to build complete, end-to-end applications from scratch.', badge: 'Comprehensive', badgeClass: 'bg-[#fce4ec] text-[#c62828]', lessons: '230 lessons' },
+  { id: 'devops', icon: '🛠️', num: '05', name: 'DevOps Engineer', desc: 'Automate deployments, master Docker, Kubernetes, CI/CD pipelines, and cloud platforms.', badge: 'Advanced', badgeClass: 'bg-[#e3f2fd] text-[#1565c0]', lessons: '85 lessons' },
+  { id: 'mobile', icon: '📱', num: '06', name: 'Mobile Developer', desc: 'Build cross-platform iOS and Android apps using React Native and modern mobile tools.', badge: 'Trending', badgeClass: 'bg-[#f3e5f5] text-[#6a1b9a]', lessons: '95 lessons' },
+];
